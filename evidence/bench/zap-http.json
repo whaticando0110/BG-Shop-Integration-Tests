@@ -1,0 +1,110 @@
+{
+  "version": "2.17.0",
+  "mode": "local proxy, GET only, scanners disabled",
+  "8000": {
+    "history": 12,
+    "responses": [
+      {
+        "page": "Select/Select_UI.php?page=1",
+        "status": 200,
+        "html": true,
+        "bytes": 2258,
+        "cache": "",
+        "pragma": ""
+      },
+      {
+        "page": "Login/Login_UI.php",
+        "status": 200,
+        "html": true,
+        "bytes": 5506,
+        "cache": "",
+        "pragma": ""
+      },
+      {
+        "page": "Select_detail/Product_detail_UI.php?ma_san_pham=1&page=1",
+        "status": 200,
+        "html": true,
+        "bytes": 3153,
+        "cache": "",
+        "pragma": ""
+      },
+      {
+        "page": "Cart/Cart_UI.php",
+        "status": 200,
+        "html": true,
+        "bytes": 2299,
+        "cache": "",
+        "pragma": ""
+      },
+      {
+        "page": "Profile/Profile_UI.php",
+        "status": 200,
+        "html": true,
+        "bytes": 4841,
+        "cache": "",
+        "pragma": ""
+      },
+      {
+        "page": "Admin/Product_admin.php",
+        "status": 200,
+        "html": true,
+        "bytes": 2950,
+        "cache": "",
+        "pragma": ""
+      }
+    ]
+  },
+  "8001": {
+    "history": 12,
+    "responses": [
+      {
+        "page": "Select/Select_UI.php?page=1",
+        "status": 200,
+        "html": true,
+        "bytes": 2270,
+        "cache": "",
+        "pragma": ""
+      },
+      {
+        "page": "Login/Login_UI.php",
+        "status": 200,
+        "html": true,
+        "bytes": 5506,
+        "cache": "",
+        "pragma": ""
+      },
+      {
+        "page": "Select_detail/Product_detail_UI.php?ma_san_pham=1&page=1",
+        "status": 200,
+        "html": true,
+        "bytes": 3157,
+        "cache": "",
+        "pragma": ""
+      },
+      {
+        "page": "Cart/Cart_UI.php",
+        "status": 200,
+        "html": true,
+        "bytes": 2297,
+        "cache": "no-store, no-cache, must-revalidate, max-age=0",
+        "pragma": "no-cache"
+      },
+      {
+        "page": "Profile/Profile_UI.php",
+        "status": 200,
+        "html": true,
+        "bytes": 4841,
+        "cache": "no-store, no-cache, must-revalidate, max-age=0",
+        "pragma": "no-cache"
+      },
+      {
+        "page": "Admin/Product_admin.php",
+        "status": 200,
+        "html": true,
+        "bytes": 2950,
+        "cache": "no-store, no-cache, must-revalidate, max-age=0",
+        "pragma": "no-cache"
+      }
+    ]
+  }
+}

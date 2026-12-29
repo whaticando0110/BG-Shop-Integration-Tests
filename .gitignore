@@ -8,3 +8,4 @@ results/
 e2e/shots/
 .firebase/
 .env*
+bench/PT*.jmx

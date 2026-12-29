@@ -9,6 +9,12 @@
 
 Tải kho về và mở [evidence/index.html](evidence/index.html) trong trình duyệt để xem dữ liệu từng ca. Đây là minh chứng của đợt chạy trước khi đóng gói. Kết quả đồng thời có thể thay đổi giữa các lần chạy.
 
+## Đo hiệu năng và kiểm tra HTTP
+
+- [Cài đặt và chạy JMeter, Selenium, ZAP Proxy](bench/README.md)
+- [Kết quả hai phiên bản và dữ liệu gốc](evidence/bench/README.md)
+- [Báo cáo Word đã cập nhật](reports/BG_Shop_ZAP_JMeter.docx)
+
 ## 1. Cài đặt trên Windows
 
 Cài [Git](https://git-scm.com/download/win), [Python 3.12](https://www.python.org/downloads/) kèm Python Launcher, [Node.js 24](https://nodejs.org/), [JDK 21 trở lên](https://adoptium.net/) và [Google Chrome](https://www.google.com/chrome/). Mở PowerShell mới, chạy từng dòng.
