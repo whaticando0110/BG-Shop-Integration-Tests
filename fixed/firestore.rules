@@ -1,0 +1,31 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function dangNhap() { return request.auth != null; }
+    function laAdmin() { return dangNhap() && get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'admin'; }
+    function moi() { return request.resource.data; }
+
+    match /users/{uid} {
+      allow read: if dangNhap() && (request.auth.uid == uid || laAdmin());
+      allow create: if dangNhap() && request.auth.uid == uid && moi().get('role', 'customer') == 'customer';
+      allow update: if dangNhap() && ((request.auth.uid == uid && moi().get('role', 'customer') == resource.data.get('role', 'customer')) || laAdmin());
+    }
+    match /products/{id} {
+      allow read: if true;
+      allow create, delete: if laAdmin();
+      // Khách chỉ được giảm tồn kho khi đặt hàng, không được đổi trường khác
+      allow update: if laAdmin() || (dangNhap()
+        && moi().diff(resource.data).affectedKeys().hasOnly(['so_luong_ton', 'trang_thai'])
+        && moi().so_luong_ton is int && moi().so_luong_ton >= 0 && moi().so_luong_ton < resource.data.so_luong_ton
+        && moi().trang_thai == (moi().so_luong_ton == 0 ? 'het_hang' : resource.data.get('trang_thai', 'con_hang')));
+    }
+    match /thuong_hieu/{id} { allow read: if true; allow write: if laAdmin(); }
+    match /loai_san_pham/{id} { allow read: if true; allow write: if laAdmin(); }
+    match /carts/{uid} { allow read, write: if dangNhap() && request.auth.uid == uid; }
+    match /orders/{id} {
+      allow read: if dangNhap() && (resource.data.userId == request.auth.uid || laAdmin());
+      allow create: if dangNhap() && moi().userId == request.auth.uid && moi().status == 'Chờ xác nhận' && moi().items.size() > 0;
+      allow update: if laAdmin();
+    }
+  }
+}

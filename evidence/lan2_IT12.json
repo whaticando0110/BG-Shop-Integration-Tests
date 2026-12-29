@@ -1,0 +1,22 @@
+{
+  "orders": [
+    {
+      "totalAmount": 2489000,
+      "status": "Chờ xác nhận"
+    }
+  ],
+  "stock": {
+    "1": 0,
+    "2": 10
+  },
+  "carts": [
+    [
+      [
+        1,
+        1
+      ]
+    ],
+    []
+  ],
+  "accounts": 3
+}

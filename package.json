@@ -1,0 +1,2 @@
+{ "name": "bo-kiem-thu-bg-shop", "private": true,
+  "devDependencies": { "firebase-tools": "14.27.0" } }

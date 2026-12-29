@@ -1,0 +1,16 @@
+{
+  "orders": [
+    {
+      "totalAmount": 4978000,
+      "status": "Đã hủy"
+    }
+  ],
+  "stock": {
+    "1": 10,
+    "2": 10
+  },
+  "carts": [
+    []
+  ],
+  "accounts": 3
+}

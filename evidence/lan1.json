@@ -1,0 +1,107 @@
+{
+ "IT01": {
+  "kq": "passed",
+  "giay": 0.626,
+  "loi": ""
+ },
+ "IT02": {
+  "kq": "failed",
+  "giay": 0.931,
+  "loi": "Hồ sơ không được tạo nhưng tài khoản vẫn còn trong Authentication\nassert 4 == 3"
+ },
+ "IT03": {
+  "kq": "passed",
+  "giay": 0.784,
+  "loi": ""
+ },
+ "IT04": {
+  "kq": "passed",
+  "giay": 1.2,
+  "loi": ""
+ },
+ "IT05": {
+  "kq": "failed",
+  "giay": 1.885,
+  "loi": "Trang nạp lại vẫn dùng giá cũ 2.489.000₫\nassert '3.000.000₫' in '\\n      \\n        \\n          \\n        \\n        \\n          Asmodee\\n          Small World\\n          2.489.000₫\\n        \\n      \\n    \\n      \\n        \\n          \\n        \\n        \\n          FryxGames\\n          Terraforming Mars\\n          3.019.000₫\\n        \\n      \\n    \\n      \\n        \\n          \\n        \\n        \\n          USAopoly\\n          Flip 7\\n          450.000₫\\n        \\n      \\n    \\n      \\n        \\"
+ },
+ "IT06": {
+  "kq": "passed",
+  "giay": 1.128,
+  "loi": ""
+ },
+ "IT07": {
+  "kq": "passed",
+  "giay": 0.955,
+  "loi": ""
+ },
+ "IT08": {
+  "kq": "passed",
+  "giay": 2.001,
+  "loi": ""
+ },
+ "IT09": {
+  "kq": "failed",
+  "giay": 8.113,
+  "loi": "Mất một sản phẩm ở 10 trên 10 lượt thêm đồng thời\nassert 10 == 0"
+ },
+ "IT10": {
+  "kq": "passed",
+  "giay": 1.03,
+  "loi": ""
+ },
+ "IT11": {
+  "kq": "passed",
+  "giay": 0.954,
+  "loi": ""
+ },
+ "IT12": {
+  "kq": "passed",
+  "giay": 4.13,
+  "loi": ""
+ },
+ "IT13": {
+  "kq": "failed",
+  "giay": 5.219,
+  "loi": "Một giỏ hàng tạo ra 2 đơn, tồn kho còn 6\nassert (2 == 1)"
+ },
+ "IT14": {
+  "kq": "passed",
+  "giay": 0.874,
+  "loi": ""
+ },
+ "IT15": {
+  "kq": "failed",
+  "giay": 0.648,
+  "loi": "Đơn hàng ghi 2489000, giá hiện hành là 3000000\nassert (1 == 1 and 2489000 == 3000000)\n +  where 1 = len([{'userId': 'y5KgGxaeld9y515Ge6LwsDODsPqg', 'items': [{'docId': '1', 'ma_san_pham': 1, 'ten_san_pham': 'Small World', 'gia': 2489000, ...}], 'totalAmount': 2489000, 'status': 'Chờ xác nhận', ...}])"
+ },
+ "IT16": {
+  "kq": "passed",
+  "giay": 0.892,
+  "loi": ""
+ },
+ "IT17": {
+  "kq": "passed",
+  "giay": 1.082,
+  "loi": ""
+ },
+ "IT18": {
+  "kq": "passed",
+  "giay": 5.167,
+  "loi": ""
+ },
+ "IT19": {
+  "kq": "failed",
+  "giay": 5.229,
+  "loi": "Tồn kho sau khi hủy là 8 và 9, mong đợi 10 và 10\nassert ('\\u0110\\xe3 h\\u1ee7y' == '\\u0110\\xe3 h\\u1ee7y'\n  \n    Đã hủy and (8, 9) == (10, 10)\n  \n  At index 0 diff: 8 != 10\n  \n  Full diff:\n    (\n  -     10,\n  ?     ^^\n  +     8,\n  ?     ^\n  -     10,\n  ?     ^^\n  +     9,\n  ?     ^\n    ))"
+ },
+ "IT20": {
+  "kq": "failed",
+  "giay": 5.672,
+  "loi": "Tồn kho sau khi hủy là 8, mong đợi 10\nassert ('\\u0110\\xe3 h\\u1ee7y' == '\\u0110\\xe3 h\\u1ee7y'\n  \n    Đã hủy and 8 == 10)\n +  where 8 = ton(1)"
+ },
+ "IT21": {
+  "kq": "failed",
+  "giay": 5.618,
+  "loi": "Tồn kho sau khi hủy là 8, mong đợi 10\nassert ('\\u0110\\xe3 h\\u1ee7y' == '\\u0110\\xe3 h\\u1ee7y'\n  \n    Đã hủy and 8 == 10)\n +  where 8 = ton(1)"
+ }
+}
